@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokémonkaarten Winkelhandel John</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="brand">
+          <span class="brand-mark">⚡</span>
+          <div>
+            <p class="brand-title">Pokémonkaarten Winkelhandel John</p>
+            <p class="brand-subtitle">Verhandel, toon en upload jouw kaarten</p>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="#aanbod">Aanbod</a>
+          <a href="#upload">Upload</a>
+          <a href="#prijzen">Prijzen</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div>
+            <p class="eyebrow">Nieuwe ruilplekken voor verzamelaars</p>
+            <h1>Verhandel Pokémon kaarten met vertrouwen en flair.</h1>
+            <p class="lead">
+              Upload je kaarten, laat je collectie zien en ontvang direct biedingen van andere verzamelaars.
+            </p>
+            <div class="cta-row">
+              <a class="button primary" href="#upload">Kaart uploaden</a>
+              <a class="button ghost" href="#aanbod">Bekijk aanbod</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <p class="stat-value">2.4k+</p>
+                <p class="stat-label">Actieve verzamelaars</p>
+              </div>
+              <div>
+                <p class="stat-value">12.8k</p>
+                <p class="stat-label">Kaarten in omloop</p>
+              </div>
+              <div>
+                <p class="stat-value">99%</p>
+                <p class="stat-label">Tevredenheid</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="card-preview">
+              <img src="https://images.unsplash.com/photo-1611095787067-113c9e0f0d2a?auto=format&fit=crop&w=400&q=80" alt="Pokémon kaart collectie" />
+              <div class="preview-badge">Live preview</div>
+            </div>
+            <div class="card-meta">
+              <p class="card-title">Charizard VMAX</p>
+              <p class="card-subtitle">Biedingen starten vanaf €140</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="aanbod" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Populair aanbod</h2>
+            <p>Ontdek kaarten die nu het meest worden verhandeld.</p>
+          </div>
+          <div class="grid">
+            <article class="offer-card">
+              <div class="offer-tag">Hot deal</div>
+              <h3>Pikachu Illustrator</h3>
+              <p>Uniek aanbod, inclusief certificaat.</p>
+              <div class="offer-meta">
+                <span>€9.800</span>
+                <button class="button small">Doe bod</button>
+              </div>
+            </article>
+            <article class="offer-card">
+              <div class="offer-tag">Nieuw</div>
+              <h3>Blastoise Base Set</h3>
+              <p>Mint condition, perfect voor grading.</p>
+              <div class="offer-meta">
+                <span>€420</span>
+                <button class="button small">Doe bod</button>
+              </div>
+            </article>
+            <article class="offer-card">
+              <div class="offer-tag">Ruilbaar</div>
+              <h3>Espeon GX</h3>
+              <p>Zoekt een ruil voor Eeveelution set.</p>
+              <div class="offer-meta">
+                <span>€110</span>
+                <button class="button small">Start ruil</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="upload" class="section alt">
+        <div class="container upload-section">
+          <div>
+            <div class="section-header">
+              <h2>Upload je kaart</h2>
+              <p>Voeg je kaarten toe en trek direct geïnteresseerde verzamelaars aan.</p>
+            </div>
+            <form class="upload-form">
+              <label>
+                Kaartnaam
+                <input type="text" name="card-name" placeholder="Bijv. Lugia V" required />
+              </label>
+              <label>
+                Staat van de kaart
+                <select name="condition" required>
+                  <option value="">Selecteer staat</option>
+                  <option>Mint</option>
+                  <option>Near Mint</option>
+                  <option>Excellent</option>
+                  <option>Played</option>
+                </select>
+              </label>
+              <label>
+                Vraagprijs (€)
+                <input type="number" name="price" placeholder="150" min="1" required />
+              </label>
+              <label>
+                Upload afbeelding
+                <input id="card-upload" type="file" accept="image/*" />
+              </label>
+              <button class="button primary" type="submit">Upload kaart</button>
+            </form>
+          </div>
+          <div class="upload-preview">
+            <p class="preview-title">Preview van je upload</p>
+            <div class="preview-box">
+              <img id="preview-image" src="https://images.unsplash.com/photo-1622151834674-463a22bfede2?auto=format&fit=crop&w=400&q=80" alt="Voorbeeld kaart" />
+              <div class="preview-details">
+                <p id="preview-name">Nog geen kaart geüpload</p>
+                <p id="preview-meta">Selecteer een afbeelding om te starten.</p>
+              </div>
+            </div>
+            <ul class="preview-list" id="preview-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="prijzen" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Handelsopties</h2>
+            <p>Kies het pakket dat past bij jouw collectie en doelen.</p>
+          </div>
+          <div class="grid pricing">
+            <article class="price-card">
+              <h3>Starter</h3>
+              <p class="price">€0</p>
+              <ul>
+                <li>Tot 5 uploads</li>
+                <li>Basis biedingen</li>
+                <li>Community support</li>
+              </ul>
+              <button class="button ghost">Start gratis</button>
+            </article>
+            <article class="price-card featured">
+              <h3>Collector</h3>
+              <p class="price">€19 / maand</p>
+              <ul>
+                <li>Onbeperkte uploads</li>
+                <li>Premium zichtbaarheid</li>
+                <li>Verzekerde verzending</li>
+              </ul>
+              <button class="button primary">Kies Collector</button>
+            </article>
+            <article class="price-card">
+              <h3>Store</h3>
+              <p class="price">€49 / maand</p>
+              <ul>
+                <li>Teamaccounts</li>
+                <li>Automatische biedingen</li>
+                <li>Priority support</li>
+              </ul>
+              <button class="button ghost">Contact sales</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-content">
+          <div>
+            <h2>Blijf in contact</h2>
+            <p>
+              Heb je vragen over ruilen, waardebepaling of veiligheid? We helpen je graag persoonlijk.
+            </p>
+          </div>
+          <div class="contact-card">
+            <p><strong>Email</strong></p>
+            <p>support@pokemonkaartenjohn.nl</p>
+            <p><strong>WhatsApp</strong></p>
+            <p>+31 6 1234 5678</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2024 Pokémonkaarten Winkelhandel John. Alle rechten voorbehouden.</p>
+        <div class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Voorwaarden</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
